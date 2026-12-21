@@ -1,6 +1,6 @@
 {
   "name": "larvitgeodata",
-  "version": "4.0.68",
+  "version": "4.0.69",
   "contributors": [
     {
       "name": "lipis",
@@ -15,8 +15,8 @@
     "larvitutils": "^5.0.0"
   },
   "devDependencies": {
-    "eslint": "10.14.0",
-    "mocha": "11.8.0",
+    "eslint": "10.17.0",
+    "mocha": "11.8.2",
     "nyc": "18.0.0"
   },
   "description": "Geo data, primarily ISO territories, languages etc. Data fetched mostly from CLDR.",
